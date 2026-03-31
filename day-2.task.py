@@ -4,42 +4,42 @@
 a = 10
 b = 20
 c = a+b
-print(c)
+print('addition of two numbers',c)
 
 #(-)
 a = 10
 b = 20
 c = a-b
-print(c)
+print('subtraction of two numbers',c)
 
 #(*)
 a = 10
 b = 20
 c = a*b
-print(c)
+print('multiplication of two numbers',c)
 
 #(/)
 a = 10
 b = 20
 c = a/b
-print(c)
+print('division of two numbers',c)
 
 #(%)
 a = 10
 b = 20
 c = a%b
-print(c)
+print('percentage of two numbers',c)
 
 #(//)
 a = 10
 b = 20
 c = a//b
-print(c)
+print('double of two numbers',c)
 
 #(**)
 a = 10
 b = 20
 c = a**b
-print(c)
+print('exponential of two numbers',c)
 
 
